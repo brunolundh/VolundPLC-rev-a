@@ -10,25 +10,29 @@ Embla is the main PLC module in VölundPLC: ESP32-S3-WROOM-1-N16R8, Phoenix **BC
 
 Standalone use does not need HBUS. HBUS is only for joining expansion modules on the rail.
 
+## Board preview
+
+| Front | Back |
+|-------|------|
+| ![PCB front](images/PCB_Front.png) | ![PCB back](images/PCB_Back.png) |
+
 ## Review files
 
 | Path | What |
 |------|------|
-| [`schematic/SCH_Embla_2026-08-26.pdf`](schematic/SCH_Embla_2026-08-26.pdf) | Schematic (8 sheets) |
-| [`schematic/Netlist_VolundPLC_Embla_2026-08-26.tel`](schematic/Netlist_VolundPLC_Embla_2026-08-26.tel) | Netlist from that schematic |
-| [`gerber/Gerber_PCB_REV1_2026-08-27.zip`](gerber/Gerber_PCB_REV1_2026-08-27.zip) | JLCPCB-accepted 4-layer Gerber |
+| [`schematic/SCH_Embla_2026-08-30.pdf`](schematic/SCH_Embla_2026-08-30.pdf) | Schematic |
+| [`gerber/Gerber_PCB_REV1_2026-08-30.zip`](gerber/Gerber_PCB_REV1_2026-08-30.zip) | 4-layer Gerber (REV1) |
+| [`source/ProPrj_VolundPLC_2026-08-30.epro2`](source/ProPrj_VolundPLC_2026-08-30.epro2) | EasyEDA Pro project |
+| [`images/PCB_Front.png`](images/PCB_Front.png) / [`PCB_Back.png`](images/PCB_Back.png) | Layout renders |
 | [`bom/Embla-Rev-A-lcsc.csv`](bom/Embla-Rev-A-lcsc.csv) | LCSC / EasyEDA parts list |
 | [`drawings/Embla-PCB-outline-BC-107-6.dxf`](drawings/Embla-PCB-outline-BC-107-6.dxf) | Board outline for BC 107,6 |
 | [`docs/architecture-rev-a.md`](docs/architecture-rev-a.md) | Architecture / pin map |
 | [`docs/power-budget-rev-a.md`](docs/power-budget-rev-a.md) | Power budget |
 | [`docs/easyeda-vs-flux-changes.md`](docs/easyeda-vs-flux-changes.md) | EasyEDA vs Flux part changes |
 
-Live CAD is EasyEDA Pro (not in this repo). Flux was the earlier schematic source.
+## Snapshot notes
 
-## Snapshot caveats
-
-- Gerber is **2026-08-27**. Test points **TP3, TP6, TP7, TP8** were added on the board after this zip. TP1–TP12 are intended.
-- Schematic PDF / netlist are **2026-08-26**. Later net names (e.g. `24V_PROTECTED` vs `NET_1`) may differ in EasyEDA.
+- Files dated **2026-08-30**. TP1–TP12 should be on the board.
 - This is a first PCB spin. No CE, not for installed electrical cabinets.
 
 ## Please look at
